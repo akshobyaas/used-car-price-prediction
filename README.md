@@ -2,7 +2,7 @@
 
 Predicts the resale value of a used car using an **XGBoost regression model** trained on the CarDekho dataset.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io)
+https://used-car-price-prediction-ml.streamlit.app/
 
 ---
 
@@ -20,8 +20,8 @@ Predicts the resale value of a used car using an **XGBoost regression model** tr
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/akshobyaas/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/akshobyaas/used-car-price-prediction.git
+cd used-car-price-prediction
 ```
 
 ### 2. Download the dataset
@@ -47,19 +47,6 @@ streamlit run app.py
 ```
 
 The model trains automatically on first run, then results are cached for the session.
-
----
-
-## Hosting on Streamlit Cloud
-
-1. Push this repo to GitHub (without the `dataset/` folder — see note below)
-2. Go to [share.streamlit.io](https://share.streamlit.io) → **New app**
-3. Connect your GitHub repo and set **Main file path** to `app.py`
-4. Deploy!
-
-> ⚠️ **Dataset note:** Streamlit Cloud cannot access Kaggle directly.  
-> You must commit `dataset/car_data.csv` to your repo for the hosted app to work.  
-> The file is ~1.5 MB so it's fine to include in git.
 
 ---
 
