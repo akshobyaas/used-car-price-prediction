@@ -2,7 +2,7 @@
 
 Predicts the resale value of a used car using an **XGBoost regression model** trained on the CarDekho dataset.
 
-https://used-car-price-prediction-ml.streamlit.app/
+**[Try the live app](https://used-car-price-prediction-ml.streamlit.app/)**
 
 ---
 
@@ -24,29 +24,17 @@ git clone https://github.com/akshobyaas/used-car-price-prediction.git
 cd used-car-price-prediction
 ```
 
-### 2. Download the dataset
-- Go to: https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho
-- Download `car data.csv` → rename to `car_data.csv` → place inside a `dataset/` folder:
-```
-your-repo/
-├── app.py
-├── requirements.txt
-├── README.md
-└── dataset/
-    └── car_data.csv
-```
-
-### 3. Install dependencies
+### 2. Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the app
+### 3. Run the app
 ```bash
 streamlit run app.py
 ```
 
-The model trains automatically on first run, then results are cached for the session.
+The dataset is included in `dataset/`. The model trains automatically on first run, then results are cached for the session.
 
 ---
 
